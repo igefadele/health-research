@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Pharmacy Batch FEFO Simulation"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "MedQrib Research / Independent"
+repository-code: "https://github.com/igefadele/medqrib/tree/main/papers/paper9-pharmacy-batch-fefo-simulation"
+url: "https://github.com/igefadele/medqrib"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "medqrib"
+  - "paper9-pharmacy-batch-fefo-simulation"
+
+preferred-citation:
+  type: article
+  title: "Pharmacy Batch FEFO Simulation — Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "MedQrib Research / Independent"
+  year: 2026

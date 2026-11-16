@@ -1,0 +1,5 @@
+Privacy Protection Layer,Mechanism / Primitive,Latency / Throughput,Re-Identification Attack Risk,NDPA Statutory Ground
+Layer 1: Role-Based Access Control (RBAC),Query-level Token Authorization (Filament Shield),106.24 us / query,14.2% (Internal Insider Leakage),Section 24(1)(c) Data Minimization
+Layer 2: Local On-Premises Pseudonymization,Salted HMAC-SHA256 Key Vault,25.56 us / record,2.4% (Direct Identifier Stripping),Section 30 Sensitive Personal Data
+Layer 3: Vital-Interest Emergency Protocol,Dual-Signature Break-Glass + Audit Hash-Chain,< 250 ms invocation,0.1% (Tamper-Evident Ledger),Section 30(1)(d) Vital Interests
+Layer 4: Differential Privacy on Capacity Streams,Discrete Laplace Noise (epsilon = 0.5),MAE = 1.4 beds (0.42 us),1.2% (Membership Inference Defense),Section 37 Privacy by Design

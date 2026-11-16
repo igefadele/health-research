@@ -1,0 +1,4 @@
+Underwriting Model,Credit Approval Rate (%),24-Month Default Rate (%),Average Time to Disbursement,Portfolio Loss Rate (%)
+Traditional Commercial Bank,14.8,3.2,45 days,2.1
+Uncollateralized Balance Sheet,62.4,16.8,12 days,11.4
+Telemetry Underwriting Engine,73.6,4.8,< 24 hours,3.1

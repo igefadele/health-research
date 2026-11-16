@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Event-Driven Hospital Telemetry"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "MedQrib Research / Independent"
+repository-code: "https://github.com/igefadele/medqrib/tree/main/papers/paper8-event-driven-hospital-telemetry"
+url: "https://github.com/igefadele/medqrib"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "medqrib"
+  - "paper8-event-driven-hospital-telemetry"
+
+preferred-citation:
+  type: article
+  title: "Event-Driven Hospital Telemetry — Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "MedQrib Research / Independent"
+  year: 2026

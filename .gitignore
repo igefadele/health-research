@@ -1,0 +1,22 @@
+# OS & System
+.DS_Store
+Thumbs.db
+
+# Python & Jupyter Bytecode & Caches
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Private Manuscripts, Word & Output Binaries
+*manuscript*
+*.docx
+*.pdf
+*.tex
+
+# Environments & Packaging
+venv/
+.venv/
+env/
+*.zip
+*.tar.gz

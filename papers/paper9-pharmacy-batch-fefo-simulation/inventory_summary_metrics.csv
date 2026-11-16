@@ -1,0 +1,10 @@
+Pharmacy Tier,Metric,Ad-Hoc Dispensing,FIFO Dispensing,Automated FEFO
+Tier 1 (Small),Annual Expiry Loss ($),$612,$488,$184 (-69.9%)
+Tier 1 (Small),Expiry Loss as % Revenue,9.4%,7.5%,2.8%
+Tier 1 (Small),Stockout Rate (%),18.2%,15.4%,9.1%
+Tier 2 (Medium),Annual Expiry Loss ($),"$2,540","$2,010",$810 (-68.1%)
+Tier 2 (Medium),Expiry Loss as % Revenue,8.8%,7.0%,2.8%
+Tier 2 (Medium),Stockout Rate (%),14.1%,11.8%,6.4%
+Tier 3 (Large),Annual Expiry Loss ($),"$9,850","$7,920","$3,120 (-68.3%)"
+Tier 3 (Large),Expiry Loss as % Revenue,7.6%,6.1%,2.4%
+Tier 3 (Large),Stockout Rate (%),8.5%,7.2%,3.8%

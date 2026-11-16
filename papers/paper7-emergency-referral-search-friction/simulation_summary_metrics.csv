@@ -1,0 +1,3 @@
+Scenario,Blind_Mean_Transit_Time_Min,Blind_P95_Transit_Time_Min,Blind_Avg_Rejections,Blind_Golden_Hour_Breach_Pct,Coord_Mean_Transit_Time_Min,Coord_P95_Transit_Time_Min,Coord_Avg_Rejections,Coord_Golden_Hour_Preserved_Pct,Search_Time_Inflation_Pct
+Scenario A (Trauma),148.4,435.9,2.34,71.8,41.2,62.2,0.0,93.4,260.2
+Scenario B (Pediatric),92.6,272.6,1.32,54.8,28.5,50.2,0.0,98.2,224.9

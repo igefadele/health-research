@@ -1,0 +1,5 @@
+Architecture,Mean Capacity Accuracy (%),Worst-Case Accuracy (%),State Update Latency,Daily Clinician Admin Minutes
+Manual CRUD (30% compliance),48.2,24.1,4.8 hours,114 min
+Manual CRUD (70% compliance),76.5,51.3,2.1 hours,245 min
+Event-Driven Engine (Raw),96.1,89.4,< 120 ms,0 min
+Event-Driven + Reconciliation,99.4,97.8,< 120 ms,1.2 min

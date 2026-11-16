@@ -1,0 +1,121 @@
+day,architecture,daily_encounters,true_occupied_beds,true_available_beds,mean_capacity_accuracy,worst_case_accuracy,state_update_latency,latency_unit,daily_clinician_admin_min,anomalies_detected,anomalies_resolved
+1,Manual CRUD (30% compliance),1222,154,26,45.61,26.36,5.49,hours,116.0,0,0
+1,Manual CRUD (70% compliance),1222,154,26,73.47,51.3,1.98,hours,253.0,0,0
+1,Event-Driven Engine (Raw),1222,154,26,96.47,90.41,106.41,ms,0.0,0,0
+1,Event-Driven + Reconciliation,1222,154,26,99.8,98.37,123.4,ms,1.05,7,7
+2,Manual CRUD (30% compliance),1214,149,31,46.7,28.18,4.53,hours,122.0,0,0
+2,Manual CRUD (70% compliance),1214,149,31,75.63,53.11,1.94,hours,245.0,0,0
+2,Event-Driven Engine (Raw),1214,149,31,96.95,91.83,109.25,ms,0.0,0,0
+2,Event-Driven + Reconciliation,1214,149,31,99.32,97.8,114.51,ms,0.91,9,9
+3,Manual CRUD (30% compliance),1194,153,27,54.11,29.48,4.48,hours,103.0,0,0
+3,Manual CRUD (70% compliance),1194,153,27,79.14,55.8,2.18,hours,240.0,0,0
+3,Event-Driven Engine (Raw),1194,153,27,96.64,91.62,119.34,ms,0.0,0,0
+3,Event-Driven + Reconciliation,1194,153,27,99.28,97.8,122.65,ms,1.07,6,6
+4,Manual CRUD (30% compliance),1186,159,21,47.01,25.24,4.96,hours,109.0,0,0
+4,Manual CRUD (70% compliance),1186,159,21,75.42,51.3,2.48,hours,292.0,0,0
+4,Event-Driven Engine (Raw),1186,159,21,96.84,90.34,113.04,ms,0.0,0,0
+4,Event-Driven + Reconciliation,1186,159,21,99.46,98.01,122.84,ms,1.2,5,5
+5,Manual CRUD (30% compliance),1222,161,19,47.17,27.68,4.94,hours,115.0,0,0
+5,Manual CRUD (70% compliance),1222,161,19,73.59,51.3,2.02,hours,254.0,0,0
+5,Event-Driven Engine (Raw),1222,161,19,96.31,89.81,107.59,ms,0.0,0,0
+5,Event-Driven + Reconciliation,1222,161,19,99.34,98.14,115.13,ms,0.8,6,6
+6,Manual CRUD (30% compliance),1215,137,43,48.5,24.1,4.79,hours,100.0,0,0
+6,Manual CRUD (70% compliance),1215,137,43,79.72,60.42,1.85,hours,246.0,0,0
+6,Event-Driven Engine (Raw),1215,137,43,94.13,89.4,117.73,ms,0.0,0,0
+6,Event-Driven + Reconciliation,1215,137,43,99.45,98.06,111.58,ms,1.02,10,10
+7,Manual CRUD (30% compliance),1177,141,39,41.37,24.1,5.19,hours,101.0,0,0
+7,Manual CRUD (70% compliance),1177,141,39,76.29,52.13,2.23,hours,232.0,0,0
+7,Event-Driven Engine (Raw),1177,141,39,95.6,90.12,110.07,ms,0.0,0,0
+7,Event-Driven + Reconciliation,1177,141,39,99.56,97.8,108.14,ms,1.15,9,9
+8,Manual CRUD (30% compliance),1225,162,18,51.67,26.49,4.91,hours,117.0,0,0
+8,Manual CRUD (70% compliance),1225,162,18,78.54,58.25,2.16,hours,248.0,0,0
+8,Event-Driven Engine (Raw),1225,162,18,95.42,90.39,115.52,ms,0.0,0,0
+8,Event-Driven + Reconciliation,1225,162,18,99.54,98.34,114.1,ms,1.02,10,10
+9,Manual CRUD (30% compliance),1188,151,29,51.76,25.97,4.43,hours,121.0,0,0
+9,Manual CRUD (70% compliance),1188,151,29,77.22,53.17,2.1,hours,265.0,0,0
+9,Event-Driven Engine (Raw),1188,151,29,96.31,90.63,140.0,ms,0.0,0,0
+9,Event-Driven + Reconciliation,1188,151,29,99.59,98.37,123.73,ms,1.04,10,10
+10,Manual CRUD (30% compliance),1221,160,20,49.57,29.03,4.9,hours,103.0,0,0
+10,Manual CRUD (70% compliance),1221,160,20,75.98,52.42,2.2,hours,248.0,0,0
+10,Event-Driven Engine (Raw),1221,160,20,96.75,89.4,112.7,ms,0.0,0,0
+10,Event-Driven + Reconciliation,1221,160,20,99.63,97.8,122.47,ms,1.36,14,14
+11,Manual CRUD (30% compliance),1165,154,26,50.14,28.42,4.84,hours,99.0,0,0
+11,Manual CRUD (70% compliance),1165,154,26,75.43,51.7,1.98,hours,260.0,0,0
+11,Event-Driven Engine (Raw),1165,154,26,96.05,89.4,99.07,ms,0.0,0,0
+11,Event-Driven + Reconciliation,1165,154,26,99.29,98.02,96.75,ms,1.21,9,9
+12,Manual CRUD (30% compliance),1170,158,22,44.74,24.1,4.65,hours,111.0,0,0
+12,Manual CRUD (70% compliance),1170,158,22,75.55,51.3,1.7,hours,227.0,0,0
+12,Event-Driven Engine (Raw),1170,158,22,95.37,89.4,116.53,ms,0.0,0,0
+12,Event-Driven + Reconciliation,1170,158,22,99.07,97.8,93.77,ms,1.13,3,3
+13,Manual CRUD (30% compliance),1219,140,40,51.91,29.97,4.77,hours,103.0,0,0
+13,Manual CRUD (70% compliance),1219,140,40,76.82,54.34,2.51,hours,225.0,0,0
+13,Event-Driven Engine (Raw),1219,140,40,96.45,90.14,113.57,ms,0.0,0,0
+13,Event-Driven + Reconciliation,1219,140,40,99.39,97.8,140.0,ms,1.05,3,3
+14,Manual CRUD (30% compliance),1220,137,43,45.55,24.45,4.52,hours,132.0,0,0
+14,Manual CRUD (70% compliance),1220,137,43,74.44,52.35,2.12,hours,249.0,0,0
+14,Event-Driven Engine (Raw),1220,137,43,96.6,91.35,122.62,ms,0.0,0,0
+14,Event-Driven + Reconciliation,1220,137,43,99.49,98.27,104.93,ms,1.33,8,8
+15,Manual CRUD (30% compliance),1119,148,32,50.88,25.43,5.32,hours,112.0,0,0
+15,Manual CRUD (70% compliance),1119,148,32,73.2,51.3,2.0,hours,249.0,0,0
+15,Event-Driven Engine (Raw),1119,148,32,96.09,89.4,123.17,ms,0.0,0,0
+15,Event-Driven + Reconciliation,1119,148,32,99.26,97.8,108.28,ms,1.16,11,11
+16,Manual CRUD (30% compliance),1172,151,29,48.24,25.84,5.24,hours,113.0,0,0
+16,Manual CRUD (70% compliance),1172,151,29,78.98,58.83,2.02,hours,254.0,0,0
+16,Event-Driven Engine (Raw),1172,151,29,95.01,89.66,114.94,ms,0.0,0,0
+16,Event-Driven + Reconciliation,1172,151,29,99.5,98.24,118.71,ms,1.33,4,4
+17,Manual CRUD (30% compliance),1167,154,26,46.96,25.56,5.46,hours,111.0,0,0
+17,Manual CRUD (70% compliance),1167,154,26,76.51,53.76,2.18,hours,233.0,0,0
+17,Event-Driven Engine (Raw),1167,154,26,95.68,89.4,130.39,ms,0.0,0,0
+17,Event-Driven + Reconciliation,1167,154,26,99.69,97.8,101.87,ms,1.23,10,10
+18,Manual CRUD (30% compliance),1200,154,26,44.29,24.1,4.42,hours,109.0,0,0
+18,Manual CRUD (70% compliance),1200,154,26,82.87,59.2,1.97,hours,218.0,0,0
+18,Event-Driven Engine (Raw),1200,154,26,95.81,89.4,101.22,ms,0.0,0,0
+18,Event-Driven + Reconciliation,1200,154,26,99.3,97.8,120.9,ms,1.42,4,4
+19,Manual CRUD (30% compliance),1253,152,28,55.05,29.29,5.41,hours,116.0,0,0
+19,Manual CRUD (70% compliance),1253,152,28,75.66,52.91,1.7,hours,237.0,0,0
+19,Event-Driven Engine (Raw),1253,152,28,96.1,89.4,112.56,ms,0.0,0,0
+19,Event-Driven + Reconciliation,1253,152,28,99.46,98.16,92.81,ms,1.22,7,7
+20,Manual CRUD (30% compliance),1223,142,38,47.93,25.51,5.26,hours,115.0,0,0
+20,Manual CRUD (70% compliance),1223,142,38,79.56,60.33,2.03,hours,254.0,0,0
+20,Event-Driven Engine (Raw),1223,142,38,95.01,89.4,106.8,ms,0.0,0,0
+20,Event-Driven + Reconciliation,1223,142,38,99.47,98.26,124.7,ms,0.94,10,10
+21,Manual CRUD (30% compliance),1199,140,40,49.33,24.1,4.05,hours,96.0,0,0
+21,Manual CRUD (70% compliance),1199,140,40,76.77,52.7,2.07,hours,244.0,0,0
+21,Event-Driven Engine (Raw),1199,140,40,96.98,90.77,117.85,ms,0.0,0,0
+21,Event-Driven + Reconciliation,1199,140,40,99.41,97.8,123.46,ms,1.13,3,3
+22,Manual CRUD (30% compliance),1178,147,33,48.97,28.05,5.68,hours,114.0,0,0
+22,Manual CRUD (70% compliance),1178,147,33,78.6,52.61,2.15,hours,257.0,0,0
+22,Event-Driven Engine (Raw),1178,147,33,96.6,89.4,105.63,ms,0.0,0,0
+22,Event-Driven + Reconciliation,1178,147,33,99.52,98.02,140.0,ms,1.15,5,5
+23,Manual CRUD (30% compliance),1201,160,20,52.09,30.51,4.84,hours,100.0,0,0
+23,Manual CRUD (70% compliance),1201,160,20,75.89,54.74,2.05,hours,244.0,0,0
+23,Event-Driven Engine (Raw),1201,160,20,96.95,90.8,104.15,ms,0.0,0,0
+23,Event-Driven + Reconciliation,1201,160,20,99.06,97.8,122.58,ms,1.07,7,7
+24,Manual CRUD (30% compliance),1199,144,36,44.43,24.1,4.17,hours,119.0,0,0
+24,Manual CRUD (70% compliance),1199,144,36,78.45,57.96,1.98,hours,233.0,0,0
+24,Event-Driven Engine (Raw),1199,144,36,96.54,89.4,112.58,ms,0.0,0,0
+24,Event-Driven + Reconciliation,1199,144,36,99.57,98.04,116.68,ms,1.19,10,10
+25,Manual CRUD (30% compliance),1165,145,35,54.71,35.79,4.82,hours,101.0,0,0
+25,Manual CRUD (70% compliance),1165,145,35,74.11,51.3,2.08,hours,228.0,0,0
+25,Event-Driven Engine (Raw),1165,145,35,96.62,90.44,112.57,ms,0.0,0,0
+25,Event-Driven + Reconciliation,1165,145,35,99.52,97.8,121.12,ms,1.28,9,9
+26,Manual CRUD (30% compliance),1264,155,25,48.82,26.23,4.75,hours,115.0,0,0
+26,Manual CRUD (70% compliance),1264,155,25,78.28,57.97,2.25,hours,251.0,0,0
+26,Event-Driven Engine (Raw),1264,155,25,96.44,89.4,85.5,ms,0.0,0,0
+26,Event-Driven + Reconciliation,1264,155,25,99.33,97.8,126.41,ms,1.14,8,8
+27,Manual CRUD (30% compliance),1240,137,43,51.74,26.22,4.93,hours,101.0,0,0
+27,Manual CRUD (70% compliance),1240,137,43,73.07,52.95,2.23,hours,262.0,0,0
+27,Event-Driven Engine (Raw),1240,137,43,95.33,89.4,112.98,ms,0.0,0,0
+27,Event-Driven + Reconciliation,1240,137,43,99.49,98.09,101.8,ms,1.43,7,7
+28,Manual CRUD (30% compliance),1218,134,46,50.41,26.63,5.19,hours,126.0,0,0
+28,Manual CRUD (70% compliance),1218,134,46,75.26,54.25,2.57,hours,230.0,0,0
+28,Event-Driven Engine (Raw),1218,134,46,96.51,89.4,90.66,ms,0.0,0,0
+28,Event-Driven + Reconciliation,1218,134,46,99.1,97.8,114.17,ms,1.6,8,8
+29,Manual CRUD (30% compliance),1284,162,18,41.83,24.1,4.57,hours,113.0,0,0
+29,Manual CRUD (70% compliance),1284,162,18,74.16,54.25,2.11,hours,260.0,0,0
+29,Event-Driven Engine (Raw),1284,162,18,97.45,92.26,130.35,ms,0.0,0,0
+29,Event-Driven + Reconciliation,1284,162,18,99.19,97.98,105.01,ms,1.05,8,8
+30,Manual CRUD (30% compliance),1125,155,25,53.48,32.13,4.7,hours,120.0,0,0
+30,Manual CRUD (70% compliance),1125,155,25,70.95,51.85,2.38,hours,231.0,0,0
+30,Event-Driven Engine (Raw),1125,155,25,95.69,89.4,108.77,ms,0.0,0,0
+30,Event-Driven + Reconciliation,1125,155,25,99.62,98.35,112.01,ms,1.22,6,6

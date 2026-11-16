@@ -1,0 +1,188 @@
+name: Publish Paper Subfolder to Zenodo
+
+on:
+  push:
+    # Trigger on tags formatted as: <paper-slug>-v<version>
+    # Example: paper1-synthetic-ad-fraud-benchmark-v1.0.0
+    tags:
+      - '*-v[0-9]+.[0-9]+.[0-9]+'
+  workflow_dispatch:
+    inputs:
+      paper_folder:
+        description: 'Subfolder under papers/ to publish (e.g., paper1-synthetic-ad-fraud-benchmark)'
+        required: true
+        type: string
+      version:
+        description: 'Version string (e.g., 1.0.0)'
+        required: true
+        type: string
+
+jobs:
+  publish-to-zenodo:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Parse paper folder and version
+        id: vars
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FOLDER="${{ inputs.paper_folder }}"
+            VERSION="${{ inputs.version }}"
+          else
+            TAG="${GITHUB_REF#refs/tags/}"
+            VERSION="${TAG##*-v}"
+            FOLDER="${TAG%-v*}"
+          fi
+
+          TARGET_DIR="papers/${FOLDER}"
+          if [ ! -d "$TARGET_DIR" ]; then
+            echo "Error: Directory '$TARGET_DIR' does not exist." >&2
+            exit 1
+          fi
+
+          echo "folder=$FOLDER" >> "$GITHUB_OUTPUT"
+          echo "target_dir=$TARGET_DIR" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "archive_name=${FOLDER}-v${VERSION}.zip" >> "$GITHUB_OUTPUT"
+
+      - name: Create archive of subfolder
+        run: |
+          TARGET_DIR="${{ steps.vars.outputs.target_dir }}"
+          ARCHIVE_NAME="${{ steps.vars.outputs.archive_name }}"
+
+          if [ -d "shared" ]; then
+            zip -r "$ARCHIVE_NAME" "$TARGET_DIR" shared/
+          else
+            zip -r "$ARCHIVE_NAME" "$TARGET_DIR"
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install pyyaml requests
+
+      - name: Upload and publish to Zenodo
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_BASE_URL: ${{ secrets.ZENODO_BASE_URL || 'https://zenodo.org/api' }}
+          ARCHIVE_NAME: ${{ steps.vars.outputs.archive_name }}
+          TARGET_DIR: ${{ steps.vars.outputs.target_dir }}
+          VERSION: ${{ steps.vars.outputs.version }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          python - << 'PYEOF'
+          import os
+          import sys
+          import json
+          import yaml
+          import requests
+
+          token = os.environ.get("ZENODO_TOKEN")
+          if not token:
+              print("ZENODO_TOKEN secret is not set. Skipping remote publish step.")
+              sys.exit(0)
+
+          base_url = os.environ["ZENODO_BASE_URL"].rstrip("/")
+          archive_name = os.environ["ARCHIVE_NAME"]
+          target_dir = os.environ["TARGET_DIR"]
+          version = os.environ["VERSION"]
+          repo_url = os.environ["REPO_URL"]
+          commit_sha = os.environ["COMMIT_SHA"]
+
+          headers = {"Authorization": f"Bearer {token}"}
+
+          cff_path = os.path.join(target_dir, "CITATION.cff")
+          title = f"Replication Package: {os.path.basename(target_dir)}"
+          creators = [{"name": "Fadele, Ige"}]
+          description = f"Artifacts, analysis code, and replication package for {target_dir}."
+          keywords = ["replication package", "research"]
+
+          if os.path.exists(cff_path):
+              with open(cff_path, "r", encoding="utf-8") as f:
+                  cff = yaml.safe_load(f)
+                  title = cff.get("title", title)
+                  keywords = cff.get("keywords", keywords)
+                  if "authors" in cff and isinstance(cff["authors"], list):
+                      creators = []
+                      for a in cff["authors"]:
+                          creator = {}
+                          if "family-names" in a and "given-names" in a:
+                              creator["name"] = f"{a['family-names']}, {a['given-names']}"
+                          elif "name" in a:
+                              creator["name"] = a["name"]
+                          if "affiliation" in a:
+                              creator["affiliation"] = a["affiliation"]
+                          if "orcid" in a:
+                              creator["orcid"] = a["orcid"].split("/")[-1]
+                          creators.append(creator)
+
+          tree_url = f"{repo_url}/tree/{commit_sha}/{target_dir}"
+
+          metadata = {
+              "title": title,
+              "upload_type": "dataset",
+              "description": f"{description}<br><br>Source repository tree snapshot: <a href='{tree_url}'>{tree_url}</a>",
+              "creators": creators,
+              "version": version,
+              "keywords": keywords,
+              "access_right": "open",
+              "license": "MIT",
+              "related_identifiers": [
+                  {
+                      "identifier": tree_url,
+                      "relation": "isSupplementTo",
+                      "scheme": "url"
+                  }
+              ]
+          }
+
+          print("--> 1. Creating empty deposition...")
+          res = requests.post(f"{base_url}/deposit/depositions", headers=headers, json={})
+          if res.status_code != 201:
+              sys.exit(f"Failed to create deposition: {res.status_code} - {res.text}")
+          
+          dep = res.json()
+          dep_id = dep["id"]
+          bucket_url = dep["links"]["bucket"]
+          print(f"Created deposition ID: {dep_id}")
+
+          print(f"--> 2. Uploading {archive_name} to bucket...")
+          with open(archive_name, "rb") as fp:
+              upload_res = requests.put(
+                  f"{bucket_url}/{archive_name}",
+                  data=fp,
+                  headers=headers
+              )
+          if upload_res.status_code not in (200, 201):
+              sys.exit(f"File upload failed: {upload_res.status_code} - {upload_res.text}")
+
+          print("--> 3. Updating deposition metadata...")
+          meta_res = requests.put(
+              f"{base_url}/deposit/depositions/{dep_id}",
+              headers=headers,
+              json={"metadata": metadata}
+          )
+          if meta_res.status_code != 200:
+              sys.exit(f"Failed to set metadata: {meta_res.status_code} - {meta_res.text}")
+
+          print("--> 4. Publishing deposition...")
+          pub_res = requests.post(
+              f"{base_url}/deposit/depositions/{dep_id}/actions/publish",
+              headers=headers
+          )
+          if pub_res.status_code != 202:
+              sys.exit(f"Failed to publish deposition: {pub_res.status_code} - {pub_res.text}")
+
+          final_record = pub_res.json()
+          print(f"SUCCESS! Published Zenodo Record: {final_record['links']['record_html']}")
+          print(f"Assigned Concept DOI: {final_record.get('conceptdoi')} | Version DOI: {final_record.get('doi')}")
+          PYEOF

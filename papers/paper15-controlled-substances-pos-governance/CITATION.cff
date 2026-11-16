@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Controlled Substances POS Governance"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "MedQrib Research / Independent"
+repository-code: "https://github.com/igefadele/medqrib/tree/main/papers/paper15-controlled-substances-pos-governance"
+url: "https://github.com/igefadele/medqrib"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "medqrib"
+  - "paper15-controlled-substances-pos-governance"
+
+preferred-citation:
+  type: article
+  title: "Controlled Substances POS Governance — Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "MedQrib Research / Independent"
+  year: 2026
