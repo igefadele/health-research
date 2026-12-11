@@ -110,7 +110,7 @@ def run_pharmacy_simulation(seed=42, n_runs=500):
                 })
                 
     df_runs = pd.DataFrame(run_records)
-    runs_path = os.path.join(os.path.dirname(__file__), "pharmacy_inventory_simulation_runs.csv")
+    runs_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "pharmacy_inventory_simulation_runs.csv")
     df_runs.to_csv(runs_path, index=False)
     print(f"[+] Saved Monte Carlo simulation runs: {runs_path}")
     
@@ -181,12 +181,12 @@ def run_pharmacy_simulation(seed=42, n_runs=500):
         }
     ]
     df_summary = pd.DataFrame(summary_data)
-    summary_path = os.path.join(os.path.dirname(__file__), "inventory_summary_metrics.csv")
+    summary_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "inventory_summary_metrics.csv")
     df_summary.to_csv(summary_path, index=False)
     print(f"[+] Saved summary metrics table: {summary_path}")
     
     # Generate Publication Figure
-    plot_path = os.path.join(os.path.dirname(__file__), "expiry_reduction_and_working_capital.png")
+    plot_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "figures", "expiry_reduction_and_working_capital.png")
     fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), dpi=300)
     
     tier_labels = ["Tier 1\n(Small)", "Tier 2\n(Medium)", "Tier 3\n(Large)"]

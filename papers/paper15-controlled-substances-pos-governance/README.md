@@ -38,12 +38,12 @@ Furthermore, by coupling retail checkout events with electronic wholesale goods 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_pos_governance.py` | Python 3 | Calibrated POS finite state machine and inventory reconciliation simulation script modeling 500 clinical dispensing runs and 50 pharmacies over 90 days. |
-| `pos_benchmark_runs.csv` | CSV | Raw execution log containing 500 clinical dispensing events with threat models, state aborts, and microsecond latencies. |
-| `pos_summary_metrics.csv` | CSV | Aggregated empirical summary metrics across Configuration A, B, and C. |
-| `pos_governance_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating interception rates, latency overhead breakdowns, 90-day inventory reconciliation trajectories, and shrinkage anomaly detection. |
-| `pos_controlled_substances_governance.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating state machine logic, HMAC patient hashing, and reconciliation algebra. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_pos_governance.py` | Python 3 | Calibrated POS finite state machine and inventory reconciliation simulation script modeling 500 clinical dispensing runs and 50 pharmacies over 90 days. |
+| `data/pos_benchmark_runs.csv` | CSV | Raw execution log containing 500 clinical dispensing events with threat models, state aborts, and microsecond latencies. |
+| `data/pos_summary_metrics.csv` | CSV | Aggregated empirical summary metrics across Configuration A, B, and C. |
+| `figures/pos_governance_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating interception rates, latency overhead breakdowns, 90-day inventory reconciliation trajectories, and shrinkage anomaly detection. |
+| `scripts/pos_controlled_substances_governance.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating state machine logic, HMAC patient hashing, and reconciliation algebra. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -81,13 +81,13 @@ A negative value ($\Delta I < 0$) immediately flags unrecorded internal theft, b
 
 ### B. Re-running the POS Governance Simulation
 ```bash
-python simulate_pos_governance.py
+python scripts/simulate_pos_governance.py
 ```
-*Expected Output:* Generates `pos_benchmark_runs.csv` (500 runs) and `pos_summary_metrics.csv`.
+*Expected Output:* Generates `data/pos_benchmark_runs.csv` (500 runs) and `data/pos_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

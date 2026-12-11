@@ -38,12 +38,12 @@ This paper provides a comparative jurisprudential analysis cross-examining NDPA 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_privacy_mechanisms.py` | Python 3 | Privacy engineering benchmark script modeling 10,000 query access events across 50 federated hospital nodes. |
-| `privacy_benchmark_runs.csv` | CSV | Raw execution log containing 10,000 benchmarked queries with security tiers, re-identification outcomes, and latencies. |
-| `privacy_summary_metrics.csv` | CSV | Aggregated summary performance metrics across the four security layers. |
-| `privacy_engineering_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating the $\epsilon$-differential privacy tradeoff, linkage attack re-identification risk curves, cryptographic execution latencies, and capacity dispersion. |
-| `health_data_privacy_engineering.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating mathematical privacy bounds, Laplace noise distributions, and threat models. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_privacy_mechanisms.py` | Python 3 | Privacy engineering benchmark script modeling 10,000 query access events across 50 federated hospital nodes. |
+| `data/privacy_benchmark_runs.csv` | CSV | Raw execution log containing 10,000 benchmarked queries with security tiers, re-identification outcomes, and latencies. |
+| `data/privacy_summary_metrics.csv` | CSV | Aggregated summary performance metrics across the four security layers. |
+| `figures/privacy_engineering_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating the $\epsilon$-differential privacy tradeoff, linkage attack re-identification risk curves, cryptographic execution latencies, and capacity dispersion. |
+| `scripts/health_data_privacy_engineering.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating mathematical privacy bounds, Laplace noise distributions, and threat models. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -80,13 +80,13 @@ $$\mathbb{P}(\mathcal{M}(D) \in S) \le e^{\epsilon} \cdot \mathbb{P}(\mathcal{M}
 
 ### B. Re-running the Privacy Benchmark Simulation
 ```bash
-python simulate_privacy_mechanisms.py
+python scripts/simulate_privacy_mechanisms.py
 ```
-*Expected Output:* Generates `privacy_benchmark_runs.csv` (10,000 queries) and `privacy_summary_metrics.csv`.
+*Expected Output:* Generates `data/privacy_benchmark_runs.csv` (10,000 queries) and `data/privacy_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

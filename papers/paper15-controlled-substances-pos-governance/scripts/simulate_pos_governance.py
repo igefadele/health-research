@@ -149,7 +149,7 @@ def run_fsm_benchmarks():
         })
 
     df = pd.DataFrame(records)
-    runs_csv = os.path.join(OUT_DIR, "pos_benchmark_runs.csv")
+    runs_csv = os.path.join(os.path.dirname(OUT_DIR), "data", "pos_benchmark_runs.csv")
     df.to_csv(runs_csv, index=False)
     print(f"[+] Saved benchmark runs: {runs_csv} ({len(df)} rows)")
 
@@ -182,7 +182,7 @@ def run_fsm_benchmarks():
         })
         
     df_sum = pd.DataFrame(summary_rows)
-    summary_csv = os.path.join(OUT_DIR, "pos_summary_metrics.csv")
+    summary_csv = os.path.join(os.path.dirname(OUT_DIR), "data", "pos_summary_metrics.csv")
     df_sum.to_csv(summary_csv, index=False)
     print(f"[+] Saved summary metrics: {summary_csv}")
     print(df_sum.to_string(index=False))
@@ -353,7 +353,7 @@ def generate_publication_figure(df_bench, days, theo_stock, phys_stock, disc):
     ax_d.legend(loc='lower left', framealpha=0.9)
 
     plt.tight_layout()
-    fig_path = os.path.join(OUT_DIR, "pos_governance_performance.png")
+    fig_path = os.path.join(os.path.dirname(OUT_DIR), "figures", "pos_governance_performance.png")
     plt.savefig(fig_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Publication figure saved successfully: {fig_path}")

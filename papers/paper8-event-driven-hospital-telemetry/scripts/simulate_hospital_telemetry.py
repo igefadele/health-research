@@ -119,7 +119,7 @@ def run_hospital_telemetry_simulation(seed=42, n_days=30):
     df_runs = pd.DataFrame(daily_records)
     
     # Save daily simulation runs
-    runs_csv_path = os.path.join(os.path.dirname(__file__), "hospital_telemetry_simulation_runs.csv")
+    runs_csv_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "hospital_telemetry_simulation_runs.csv")
     df_runs.to_csv(runs_csv_path, index=False)
     print(f"[+] Saved daily simulation runs: {runs_csv_path}")
     
@@ -155,12 +155,12 @@ def run_hospital_telemetry_simulation(seed=42, n_days=30):
         }
     ]
     df_summary = pd.DataFrame(summary_data)
-    summary_csv_path = os.path.join(os.path.dirname(__file__), "telemetry_summary_metrics.csv")
+    summary_csv_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "telemetry_summary_metrics.csv")
     df_summary.to_csv(summary_csv_path, index=False)
     print(f"[+] Saved summary metrics table: {summary_csv_path}")
     
     # Generate Publication Figure
-    plot_path = os.path.join(os.path.dirname(__file__), "capacity_accuracy_and_latency.png")
+    plot_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "figures", "capacity_accuracy_and_latency.png")
     fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), dpi=300)
     
     colors = {

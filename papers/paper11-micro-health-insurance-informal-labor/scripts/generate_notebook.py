@@ -65,8 +65,8 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 
 # Load simulation summary metrics and sample household logs
-runs_df = pd.read_csv("micro_insurance_simulation_runs.csv")
-summary_df = pd.read_csv("micro_insurance_summary_metrics.csv")
+runs_df = pd.read_csv("../data/micro_insurance_simulation_runs.csv")
+summary_df = pd.read_csv("../data/micro_insurance_summary_metrics.csv")
 print(f"Loaded {len(runs_df):,} sampled household logs across 360 operating days.")
 summary_df"""))
 

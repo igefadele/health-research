@@ -108,7 +108,7 @@ def run_calibrated_simulation():
             })
             
     df_runs = pd.DataFrame(records)
-    runs_csv_path = os.path.join(data_dir, "emergency_referral_simulation_runs.csv")
+    runs_csv_path = os.path.join(os.path.dirname(data_dir), "data", "emergency_referral_simulation_runs.csv")
     df_runs.to_csv(runs_csv_path, index=False)
     print(f"[+] Successfully exported {len(df_runs)} runs to: {runs_csv_path}")
     
@@ -141,7 +141,7 @@ def run_calibrated_simulation():
         })
         
     summary_df = pd.DataFrame(summary_rows)
-    summary_csv_path = os.path.join(data_dir, "simulation_summary_metrics.csv")
+    summary_csv_path = os.path.join(os.path.dirname(data_dir), "data", "simulation_summary_metrics.csv")
     summary_df.to_csv(summary_csv_path, index=False)
     print(f"[+] Summary metrics exported to: {summary_csv_path}\n")
     print(summary_df.to_string(index=False))

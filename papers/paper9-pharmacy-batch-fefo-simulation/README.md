@@ -33,12 +33,12 @@ This paper models and evaluates an **automated First-Expired-First-Out (FEFO) ba
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_pharmacy_inventory.py` | Python 3 | Discrete-event inventory simulation script modeling 4,500 daily SKU inventory cycles across varying shelf-life distributions and demand volatility. |
-| `pharmacy_inventory_simulation_runs.csv` | CSV | Raw daily simulation log containing 4,500 SKU simulation steps with stock levels, batch ages, expiry events, and revenues. |
-| `inventory_summary_metrics.csv` | CSV | Aggregated performance metrics comparing FIFO, LIFO, and FEFO inventory policies. |
-| `expiry_reduction_and_working_capital.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating expiry rates, working capital decay trajectories, batch age distributions, and margin gains. |
-| `pharmacy_batch_fefo_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating perishability mathematics, Poisson customer arrivals, and batch exhaustion curves. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_pharmacy_inventory.py` | Python 3 | Discrete-event inventory simulation script modeling 4,500 daily SKU inventory cycles across varying shelf-life distributions and demand volatility. |
+| `data/pharmacy_inventory_simulation_runs.csv` | CSV | Raw daily simulation log containing 4,500 SKU simulation steps with stock levels, batch ages, expiry events, and revenues. |
+| `data/inventory_summary_metrics.csv` | CSV | Aggregated performance metrics comparing FIFO, LIFO, and FEFO inventory policies. |
+| `figures/expiry_reduction_and_working_capital.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating expiry rates, working capital decay trajectories, batch age distributions, and margin gains. |
+| `scripts/pharmacy_batch_fefo_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating perishability mathematics, Poisson customer arrivals, and batch exhaustion curves. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -72,13 +72,13 @@ where $c_m$ denotes wholesale replacement acquisition cost per unit.
 
 ### B. Re-running the Pharmacy Inventory Simulation
 ```bash
-python simulate_pharmacy_inventory.py
+python scripts/simulate_pharmacy_inventory.py
 ```
-*Expected Output:* Generates `pharmacy_inventory_simulation_runs.csv` (4,500 rows) and `inventory_summary_metrics.csv`.
+*Expected Output:* Generates `data/pharmacy_inventory_simulation_runs.csv` (4,500 rows) and `data/inventory_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

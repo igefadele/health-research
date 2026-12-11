@@ -18,9 +18,9 @@ import matplotlib.gridspec as gridspec
 np.random.seed(42)
 
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
-SIM_RUNS_CSV = os.path.join(OUTPUT_DIR, "micro_insurance_simulation_runs.csv")
-SUMMARY_METRICS_CSV = os.path.join(OUTPUT_DIR, "micro_insurance_summary_metrics.csv")
-FIGURE_PNG = os.path.join(OUTPUT_DIR, "micro_insurance_actuarial_performance.png")
+SIM_RUNS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "micro_insurance_simulation_runs.csv")
+SUMMARY_METRICS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "micro_insurance_summary_metrics.csv")
+FIGURE_PNG = os.path.join(os.path.dirname(OUTPUT_DIR), "figures", "micro_insurance_actuarial_performance.png")
 
 # Cohort Configuration: 50,000 informal households (approx 200,000 covered lives)
 N_HOUSEHOLDS = 50000

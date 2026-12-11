@@ -24,9 +24,9 @@ import matplotlib.gridspec as gridspec
 np.random.seed(42)
 
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
-BENCHMARK_RUNS_CSV = os.path.join(OUTPUT_DIR, "privacy_benchmark_runs.csv")
-SUMMARY_METRICS_CSV = os.path.join(OUTPUT_DIR, "privacy_summary_metrics.csv")
-FIGURE_PNG = os.path.join(OUTPUT_DIR, "privacy_engineering_performance.png")
+BENCHMARK_RUNS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "privacy_benchmark_runs.csv")
+SUMMARY_METRICS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "privacy_summary_metrics.csv")
+FIGURE_PNG = os.path.join(os.path.dirname(OUTPUT_DIR), "figures", "privacy_engineering_performance.png")
 
 N_PATIENTS = 10000
 N_HOSPITALS = 50

@@ -339,7 +339,7 @@ ax3.grid(True, linestyle=":", alpha=0.6)
 ax3.set_ylim(0, 22)
 
 plt.tight_layout()
-fig_out = os.path.join(os.path.dirname(__file__), "expiry_reduction_and_working_capital.png")
+fig_out = os.path.join("..", "figures", "expiry_reduction_and_working_capital.png")
 plt.savefig(fig_out, dpi=300)
 plt.close()
 print(f"[+] Publication visualization saved to: {fig_out}")

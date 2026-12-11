@@ -304,7 +304,7 @@ for bar, val in zip(bars3, admin_mins):
 ax3.set_ylim(0, 280)
 
 plt.tight_layout()
-fig_out = os.path.join(os.path.dirname(__file__), "capacity_accuracy_and_latency.png")
+fig_out = os.path.join("..", "figures", "capacity_accuracy_and_latency.png")
 plt.savefig(fig_out, dpi=300)
 plt.close()
 print(f"[+] Publication visualization saved to: {fig_out}")

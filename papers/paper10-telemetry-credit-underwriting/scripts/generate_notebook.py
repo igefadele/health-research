@@ -61,8 +61,8 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 
 # Load pre-simulated empirical cohort data
-runs_df = pd.read_csv("underwriting_simulation_runs.csv")
-summary_df = pd.read_csv("underwriting_summary_metrics.csv")
+runs_df = pd.read_csv("../data/underwriting_simulation_runs.csv")
+summary_df = pd.read_csv("../data/underwriting_summary_metrics.csv")
 print(f"Loaded simulation data: {len(runs_df)} provider trajectories across 24 operating months.")
 summary_df"""))
 

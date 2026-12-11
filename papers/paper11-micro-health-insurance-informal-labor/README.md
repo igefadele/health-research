@@ -35,12 +35,12 @@ To accommodate income volatility (such as a transport driver suffering vehicle b
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_micro_health_insurance.py` | Python 3 | Actuarial Monte Carlo simulation modeling 5,000 informal policyholders across daily cash-flow volatility, grace periods, and seasonal claims over 365 days. |
-| `micro_insurance_simulation_runs.csv` | CSV | Raw daily simulation event log containing 5,000 policyholder histories with payment events, coverage states, and medical claims. |
-| `micro_insurance_summary_metrics.csv` | CSV | Aggregated empirical actuarial summary metrics comparing daily versus annual insurance models. |
-| `micro_insurance_actuarial_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating coverage retention curves, reserve fund trajectories, grace period recovery rates, and claim distributions. |
-| `micro_health_insurance_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating actuarial risk modeling, Lundberg ruin inequalities, and Markov state transitions. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_micro_health_insurance.py` | Python 3 | Actuarial Monte Carlo simulation modeling 5,000 informal policyholders across daily cash-flow volatility, grace periods, and seasonal claims over 365 days. |
+| `data/micro_insurance_simulation_runs.csv` | CSV | Raw daily simulation event log containing 5,000 policyholder histories with payment events, coverage states, and medical claims. |
+| `data/micro_insurance_summary_metrics.csv` | CSV | Aggregated empirical actuarial summary metrics comparing daily versus annual insurance models. |
+| `figures/micro_insurance_actuarial_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating coverage retention curves, reserve fund trajectories, grace period recovery rates, and claim distributions. |
+| `scripts/micro_health_insurance_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating actuarial risk modeling, Lundberg ruin inequalities, and Markov state transitions. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -73,13 +73,13 @@ ensuring that the fund maintains liquidity when rainy-season malaria spikes occu
 
 ### B. Re-running the Actuarial Simulation
 ```bash
-python simulate_micro_health_insurance.py
+python scripts/simulate_micro_health_insurance.py
 ```
-*Expected Output:* Generates `micro_insurance_simulation_runs.csv` (5,000 policyholders) and `micro_insurance_summary_metrics.csv`.
+*Expected Output:* Generates `data/micro_insurance_simulation_runs.csv` (5,000 policyholders) and `data/micro_insurance_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

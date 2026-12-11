@@ -219,7 +219,7 @@ for scn in scenarios:
 
 df_runs = pd.DataFrame(records)
 data_dir = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd()
-runs_csv_path = os.path.join(data_dir, "emergency_referral_simulation_runs.csv")
+runs_csv_path = os.path.join(os.path.dirname(data_dir), "data", "emergency_referral_simulation_runs.csv")
 df_runs.to_csv(runs_csv_path, index=False)
 print(f"[+] Successfully exported {len(df_runs)} runs to: {runs_csv_path}")
 """))
@@ -261,7 +261,7 @@ for scn in ["Scenario A (Trauma)", "Scenario B (Pediatric)"]:
     })
 
 summary_df = pd.DataFrame(summary_rows)
-summary_csv_path = os.path.join(data_dir, "simulation_summary_metrics.csv")
+summary_csv_path = os.path.join(os.path.dirname(data_dir), "data", "simulation_summary_metrics.csv")
 summary_df.to_csv(summary_csv_path, index=False)
 print(f"[+] Summary metrics exported to: {summary_csv_path}\\n")
 
@@ -331,7 +331,7 @@ axes[1].set_title("B. Transit Time Distributions by Policy & Clinical Presentati
 axes[1].legend(loc="upper right", fontsize=9, frameon=True)
 
 plt.tight_layout()
-fig_path = os.path.join(data_dir, "transit_time_distributions.png")
+fig_path = os.path.join(os.path.dirname(data_dir), "figures", "transit_time_distributions.png")
 plt.savefig(fig_path, dpi=300)
 print(f"[+] Publication figure saved to: {fig_path}")
 plt.close()

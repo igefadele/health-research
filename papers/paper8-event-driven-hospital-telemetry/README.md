@@ -33,12 +33,12 @@ This paper designs and evaluates an **event-driven hospital capacity telemetry a
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_hospital_telemetry.py` | Python 3 | Calibrated telemetry simulation script modeling 120 hospital nodes across manual, polling, and event-driven regimes over 30 days. |
-| `hospital_telemetry_simulation_runs.csv` | CSV | Raw simulation event log containing 120 hospital node runs with stale rates, latencies, and routing errors. |
-| `telemetry_summary_metrics.csv` | CSV | Aggregated empirical performance summary metrics across the three reporting regimes. |
-| `capacity_accuracy_and_latency.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating capacity stale rates, telemetry latencies, misrouting error distributions, and heartbeat freshness decay. |
-| `hospital_capacity_telemetry_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating event-driven CDC mechanics, Poisson arrival processes, and telemetry latency curves. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_hospital_telemetry.py` | Python 3 | Calibrated telemetry simulation script modeling 120 hospital nodes across manual, polling, and event-driven regimes over 30 days. |
+| `data/hospital_telemetry_simulation_runs.csv` | CSV | Raw simulation event log containing 120 hospital node runs with stale rates, latencies, and routing errors. |
+| `data/telemetry_summary_metrics.csv` | CSV | Aggregated empirical performance summary metrics across the three reporting regimes. |
+| `figures/capacity_accuracy_and_latency.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating capacity stale rates, telemetry latencies, misrouting error distributions, and heartbeat freshness decay. |
+| `scripts/hospital_capacity_telemetry_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating event-driven CDC mechanics, Poisson arrival processes, and telemetry latency curves. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -72,13 +72,13 @@ $$t_{\text{latency}} = t_{\text{commit}} + t_{\text{worker}} + t_{\text{TLS}} \a
 
 ### B. Re-running the Hospital Telemetry Simulation
 ```bash
-python simulate_hospital_telemetry.py
+python scripts/simulate_hospital_telemetry.py
 ```
-*Expected Output:* Generates `hospital_telemetry_simulation_runs.csv` (120 nodes) and `telemetry_summary_metrics.csv`.
+*Expected Output:* Generates `data/hospital_telemetry_simulation_runs.csv` (120 nodes) and `data/telemetry_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

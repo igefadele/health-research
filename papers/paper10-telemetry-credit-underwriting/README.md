@@ -33,12 +33,12 @@ To defeat adversarial fraud (where dishonest clinic operators invent fictitious 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_telemetry_underwriting.py` | Python 3 | Algorithmic underwriting simulation script modeling 250 clinic operating scenarios over 12-month loan horizons across varying revenue volatility and fraud injection. |
-| `underwriting_simulation_runs.csv` | CSV | Raw simulation event log containing 250 clinic portfolio runs with financial cash flows, default events, fraud flags, and credit scores. |
-| `underwriting_summary_metrics.csv` | CSV | Aggregated empirical credit underwriting summary metrics comparing collateralized versus telemetry models. |
-| `telemetry_underwriting_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating default rate comparisons, credit access expansion, 3-way reconciliation fraud sensitivity, and credit score distributions. |
-| `telemetry_credit_underwriting_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating cash flow modeling, default hazard curves, and algorithmic reconciliation logic. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_telemetry_underwriting.py` | Python 3 | Algorithmic underwriting simulation script modeling 250 clinic operating scenarios over 12-month loan horizons across varying revenue volatility and fraud injection. |
+| `data/underwriting_simulation_runs.csv` | CSV | Raw simulation event log containing 250 clinic portfolio runs with financial cash flows, default events, fraud flags, and credit scores. |
+| `data/underwriting_summary_metrics.csv` | CSV | Aggregated empirical credit underwriting summary metrics comparing collateralized versus telemetry models. |
+| `figures/telemetry_underwriting_performance.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating default rate comparisons, credit access expansion, 3-way reconciliation fraud sensitivity, and credit score distributions. |
+| `scripts/telemetry_credit_underwriting_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating cash flow modeling, default hazard curves, and algorithmic reconciliation logic. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -68,13 +68,13 @@ If a clinic records 100 patient consultations ($\mathbf{E}$) but only 10 medicat
 
 ### B. Re-running the Credit Underwriting Simulation
 ```bash
-python simulate_telemetry_underwriting.py
+python scripts/simulate_telemetry_underwriting.py
 ```
-*Expected Output:* Generates `underwriting_simulation_runs.csv` (250 clinics) and `underwriting_summary_metrics.csv`.
+*Expected Output:* Generates `data/underwriting_simulation_runs.csv` (250 clinics) and `data/underwriting_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

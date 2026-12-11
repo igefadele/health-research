@@ -68,8 +68,8 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 
 # Load empirical benchmark runs and summary metrics
-runs_df = pd.read_csv("privacy_benchmark_runs.csv")
-summary_df = pd.read_csv("privacy_summary_metrics.csv")
+runs_df = pd.read_csv("../data/privacy_benchmark_runs.csv")
+summary_df = pd.read_csv("../data/privacy_summary_metrics.csv")
 print(f"Loaded {len(runs_df):,} benchmark query executions across 50 simulated hospital nodes.")
 summary_df"""))
 

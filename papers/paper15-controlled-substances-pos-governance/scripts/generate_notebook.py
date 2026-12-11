@@ -42,9 +42,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Verify generated datasets
-runs_file = "pos_benchmark_runs.csv"
-metrics_file = "pos_summary_metrics.csv"
-fig_file = "pos_governance_performance.png"
+runs_file = "../data/pos_benchmark_runs.csv"
+metrics_file = "../data/pos_summary_metrics.csv"
+fig_file = "../figures/pos_governance_performance.png"
 
 print("Runs file exists:", os.path.exists(runs_file))
 print("Summary metrics file exists:", os.path.exists(metrics_file))
@@ -59,11 +59,11 @@ We load the 500 simulated clinical transaction runs across three operational con
 - **Configuration C**: Unauthorized cashier bypass attempts (100 runs)
 """))
 
-cells.append(nbf.v4.new_code_cell("""df_summary = pd.read_csv("pos_summary_metrics.csv")
+cells.append(nbf.v4.new_code_cell("""df_summary = pd.read_csv("../data/pos_summary_metrics.csv")
 df_summary
 """))
 
-cells.append(nbf.v4.new_code_cell("""df_runs = pd.read_csv("pos_benchmark_runs.csv")
+cells.append(nbf.v4.new_code_cell("""df_runs = pd.read_csv("../data/pos_benchmark_runs.csv")
 print(f"Total benchmark executions loaded: {len(df_runs)}")
 df_runs.head(10)
 """))
@@ -120,7 +120,7 @@ $$I_{\\text{theoretical}}(t) = I_{\\text{opening}} + \\sum \\text{GoodsReceipts}
 """))
 
 cells.append(nbf.v4.new_code_cell("""from IPython.display import Image
-Image("pos_governance_performance.png")
+Image("../figures/pos_governance_performance.png")
 """))
 
 cells.append(nbf.v4.new_markdown_cell("""## 5. Statistical Conclusion & Policy Implications

@@ -36,12 +36,12 @@ This paper models emergency referral as a spatial search problem over a congeste
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_referral_routing.py` | Python 3 | Calibrated Monte Carlo spatial referral routing simulation script generating 20,000 routing iterations across Lagos arterial corridors. |
-| `emergency_referral_simulation_runs.csv` | CSV | Raw row-level simulation event log containing 20,000 runs with coordinates, transit times, rejection counts, and golden hour flags. |
-| `simulation_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Scenario A and Scenario B. |
-| `transit_time_distributions.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating transit time distributions, rejection counts, golden hour preservation, and delay components. |
-| `emergency_referral_spatial_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating mathematical equations, stochastic simulations, and statistical distribution plots. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/simulate_referral_routing.py` | Python 3 | Calibrated Monte Carlo spatial referral routing simulation script generating 20,000 routing iterations across Lagos arterial corridors. |
+| `data/emergency_referral_simulation_runs.csv` | CSV | Raw row-level simulation event log containing 20,000 runs with coordinates, transit times, rejection counts, and golden hour flags. |
+| `data/simulation_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Scenario A and Scenario B. |
+| `figures/transit_time_distributions.png` | PNG (300 DPI) | Publication-grade 4-panel figure illustrating transit time distributions, rejection counts, golden hour preservation, and delay components. |
+| `scripts/emergency_referral_spatial_simulation.ipynb` | Jupyter Notebook | Interactive research notebook demonstrating mathematical equations, stochastic simulations, and statistical distribution plots. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -73,13 +73,13 @@ eliminating intermediate triage stops ($K=0$) and bounding transit to a single d
 ### B. Re-running the Spatial Simulation
 Execute the simulation script to regenerate the raw event logs and summary statistics:
 ```bash
-python simulate_referral_routing.py
+python scripts/simulate_referral_routing.py
 ```
-*Expected Output:* Generates `emergency_referral_simulation_runs.csv` (20,000 rows) and `simulation_summary_metrics.csv`.
+*Expected Output:* Generates `data/emergency_referral_simulation_runs.csv` (20,000 rows) and `data/simulation_summary_metrics.csv`.
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 Compile the Markdown manuscript into a Word document with auto-generated citations:

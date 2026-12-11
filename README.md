@@ -34,45 +34,45 @@ PUBLICATIONS/MEDQRIB/
 │   ├── paper7-emergency-referral-search-friction/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper8-event-driven-hospital-telemetry/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper9-pharmacy-batch-fefo-simulation/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper10-telemetry-credit-underwriting/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper11-micro-health-insurance-informal-labor/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper14-health-data-sovereignty-ndpa-gdpr/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper15-controlled-substances-pos-governance/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index

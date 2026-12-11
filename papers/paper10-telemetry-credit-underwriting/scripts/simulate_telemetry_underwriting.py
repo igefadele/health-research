@@ -22,9 +22,9 @@ np.random.seed(42)
 
 # Directory setup
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
-SIM_RUNS_CSV = os.path.join(OUTPUT_DIR, "underwriting_simulation_runs.csv")
-SUMMARY_METRICS_CSV = os.path.join(OUTPUT_DIR, "underwriting_summary_metrics.csv")
-FIGURE_PNG = os.path.join(OUTPUT_DIR, "telemetry_underwriting_performance.png")
+SIM_RUNS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "underwriting_simulation_runs.csv")
+SUMMARY_METRICS_CSV = os.path.join(os.path.dirname(OUTPUT_DIR), "data", "underwriting_summary_metrics.csv")
+FIGURE_PNG = os.path.join(os.path.dirname(OUTPUT_DIR), "figures", "telemetry_underwriting_performance.png")
 
 # Portfolio composition: 250 healthcare providers
 # Tier 1: Small Retail Chemists (n=100, annual revenue $20,000 - $50,000)
