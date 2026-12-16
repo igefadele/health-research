@@ -4,7 +4,7 @@ title: "Clinical Telemetry, Health Informatics & Healthcare Operations Suite"
 type: software
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "MedQrib Research / Independent"
 repository-code: "https://github.com/igefadele/medqrib-research"
@@ -22,7 +22,7 @@ references:
     title: "Emergency Referral Search Friction — Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -33,7 +33,7 @@ references:
     title: "Event-Driven Hospital Telemetry — Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -44,7 +44,7 @@ references:
     title: "Pharmacy Batch FEFO Simulation — Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -55,7 +55,7 @@ references:
     title: "Telemetry Credit Underwriting — Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Private Outpatient Clinics in Frontier Markets"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -66,7 +66,7 @@ references:
     title: "Micro-Health Insurance Informal Labor — Micro-Health Insurance for Informal Labor: Actuarial Calibration and Dynamic Reserve Sizing for Daily Mobile Premium Collections"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -77,7 +77,7 @@ references:
     title: "Health Data Sovereignty (NDPA / GDPR / HIPAA) — Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026
@@ -88,7 +88,7 @@ references:
     title: "Controlled Substances POS Governance — Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture"
     authors:
       - family-names: "Fadele"
-        given-names: "Ige"
+        given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "MedQrib Research / Independent"
     year: 2026

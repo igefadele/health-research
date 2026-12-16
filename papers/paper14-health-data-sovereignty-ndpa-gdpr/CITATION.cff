@@ -4,7 +4,7 @@ title: "Replication Package: Health Data Sovereignty (NDPA / GDPR / HIPAA)"
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "MedQrib Research / Independent"
 repository-code: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper14-health-data-sovereignty-ndpa-gdpr"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Health Data Sovereignty (NDPA / GDPR / HIPAA) — Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "MedQrib Research / Independent"
   year: 2026

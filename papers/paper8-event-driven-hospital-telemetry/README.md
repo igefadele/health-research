@@ -2,7 +2,8 @@
 
 ## Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** MEDQRIB Research Package  
 **Focus Domain:** Medical Informatics, Distributed Systems & Hospital Operations  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.
@@ -87,7 +88,7 @@ python scripts/generate_notebook.py
 ```bibtex
 @article{fadele2026eventdriven,
   title={Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines},
-  author={Fadele, Ige},
+  author={Fadele, Ige Amos},
   journal={Working Paper Series in Health Systems Informatics},
   year={2026},
   month={October}

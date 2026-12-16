@@ -2,7 +2,8 @@
 
 ## Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** MEDQRIB Research Package  
 **Focus Domain:** Healthcare Systems, Spatial Informatics & Emergency Medical Routing  
 **Study Corridor:** Metropolitan Lagos, Nigeria (150 km² urban network with 45 healthcare facilities)  
@@ -88,7 +89,7 @@ python scripts/generate_notebook.py
 ```bibtex
 @article{fadele2026emergency,
   title={Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals},
-  author={Fadele, Ige},
+  author={Fadele, Ige Amos},
   journal={Working Paper Series in Health Systems Informatics},
   year={2026},
   month={October}

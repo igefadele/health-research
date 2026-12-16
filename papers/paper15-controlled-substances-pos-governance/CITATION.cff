@@ -4,7 +4,7 @@ title: "Replication Package: Controlled Substances POS Governance"
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "MedQrib Research / Independent"
 repository-code: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper15-controlled-substances-pos-governance"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Controlled Substances POS Governance — Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "MedQrib Research / Independent"
   year: 2026
