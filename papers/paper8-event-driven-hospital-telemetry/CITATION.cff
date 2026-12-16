@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
-    orcid: "https://orcid.org/0009-0005-7288-5188"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
     affiliation: "MedQrib Research / Independent"
 repository-code: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper8-event-driven-hospital-telemetry"
 url: "https://github.com/igefadele/medqrib-research"
@@ -22,6 +22,6 @@ preferred-citation:
   authors:
     - family-names: "Fadele"
       given-names: "Ige Amos"
-      orcid: "https://orcid.org/0009-0005-7288-5188"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
       affiliation: "MedQrib Research / Independent"
   year: 2026

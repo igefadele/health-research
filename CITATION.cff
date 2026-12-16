@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
-    orcid: "https://orcid.org/0009-0005-7288-5188"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
     affiliation: "MedQrib Research / Independent"
 repository-code: "https://github.com/igefadele/medqrib-research"
 url: "https://github.com/igefadele/medqrib-research"
@@ -23,7 +23,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper7-emergency-referral-search-friction"
@@ -34,7 +34,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper8-event-driven-hospital-telemetry"
@@ -45,7 +45,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper9-pharmacy-batch-fefo-simulation"
@@ -56,7 +56,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper10-telemetry-credit-underwriting"
@@ -67,7 +67,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper11-micro-health-insurance-informal-labor"
@@ -78,7 +78,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper14-health-data-sovereignty-ndpa-gdpr"
@@ -89,7 +89,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "MedQrib Research / Independent"
     year: 2026
     url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper15-controlled-substances-pos-governance"

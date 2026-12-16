@@ -3,7 +3,7 @@
 ## Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** MEDQRIB Research Package  
 **Focus Domain:** Pharmaceutical Supply Chain Security, Regulatory Informatics & Point-of-Sale Systems  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.

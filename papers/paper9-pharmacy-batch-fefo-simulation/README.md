@@ -3,7 +3,7 @@
 ## Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** MEDQRIB Research Package  
 **Focus Domain:** Pharmaceutical Supply Chain, Operations Research & Retail Pharmacy Informatics  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.
