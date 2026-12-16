@@ -76,7 +76,6 @@ $$\mathbb{P}(\mathcal{M}(D) \in S) \le e^{\epsilon} \cdot \mathbb{P}(\mathcal{M}
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `matplotlib`, and `nbformat`.
-- Pandoc 3.0+ with `pandoc-citeproc`.
 
 ### B. Re-running the Privacy Benchmark Simulation
 ```bash
@@ -87,12 +86,6 @@ python scripts/simulate_privacy_mechanisms.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python scripts/generate_notebook.py
-```
-
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 ```
 
 ---

@@ -68,7 +68,6 @@ eliminating intermediate triage stops ($K=0$) and bounding transit to a single d
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `matplotlib`, `scipy`, and `nbformat`.
-- Pandoc 3.0+ with `pandoc-citeproc` for document compilation.
 
 ### B. Re-running the Spatial Simulation
 Execute the simulation script to regenerate the raw event logs and summary statistics:
@@ -80,13 +79,6 @@ python scripts/simulate_referral_routing.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python scripts/generate_notebook.py
-```
-
-Compile the Markdown manuscript into a Word document with auto-generated citations:
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 ```
 
 ---
