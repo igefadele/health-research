@@ -7,8 +7,8 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "MedQrib Research / Independent"
-repository-code: "https://github.com/igefadele/medqrib/tree/main/papers/paper14-health-data-sovereignty-ndpa-gdpr"
-url: "https://github.com/igefadele/medqrib"
+repository-code: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper14-health-data-sovereignty-ndpa-gdpr"
+url: "https://github.com/igefadele/medqrib-research"
 license: "MIT"
 keywords:
   - "replication package"

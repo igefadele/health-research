@@ -14,11 +14,11 @@
 Over 80 percent of the labor force in sub-Saharan Africa works within the informal economy: commercial minibus and motorcycle drivers, market traders, street artisans, and domestic workers. These workers earn volatile daily cash wages and lack formal employer-sponsored health benefits. 
 
 When acute illness strikes, informal workers face catastrophic out-of-pocket medical expenditures that plunge families into extreme poverty. Traditional health insurance schemes fail completely in this demographic:
-- Traditional insurers demand large annual or quarterly lump-sum premium payments (e.g., $100–$250 upfront).
+- Traditional insurers demand large annual or quarterly lump-sum premium payments (e.g., $100-$250 upfront).
 - Daily wage earners, who live hand-to-mouth, cannot aggregate capital for upfront annual payments.
 - As a result, voluntary insurance enrollment in informal markets hovers below **5 percent**, leaving millions uninsured.
 
-This paper presents an **actuarially calibrated micro-health insurance architecture tailored to daily cash-flow dynamics**. By integrating with mobile money and USSD telecom channels, the system unbundles bulky annual premiums into frictionless daily micro-contributions (e.g., 200–400 NGN or ~$0.25–$0.50 per day). 
+This paper presents an **actuarially calibrated micro-health insurance architecture tailored to daily cash-flow dynamics**. By integrating with mobile money and USSD telecom channels, the system unbundles bulky annual premiums into frictionless daily micro-contributions (e.g., 200-400 NGN or ~$0.25-$0.50 per day). 
 
 To accommodate income volatility (such as a transport driver suffering vehicle breakdown), the architecture models insurance coverage as a **dynamic finite state machine with smart grace periods**. Furthermore, the paper derives a mathematical formulation for **dynamic solvency reserve sizing**, shielding community risk pools against seasonal morbidity spikes (e.g., malaria transmission peaks during the rainy season) while maintaining solvency without donor subsidies.
 

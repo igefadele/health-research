@@ -1,6 +1,6 @@
 # Clinical Telemetry, Health Informatics & Healthcare Operations Suite
 
-This repository houses the public replication packages, empirical datasets, and simulation code for submission-ready papers in the **MEDQRIB** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **MEDQRIB** research series.
 
 > **Project Scope:** Health Informatics, Distributed Telemetry & Healthcare Operations  
 > **Lead Researcher:** Ige Fadele (MedQrib Research / Independent)  
@@ -8,17 +8,17 @@ This repository houses the public replication packages, empirical datasets, and 
 
 ---
 
-## Submission-Ready Papers in this Research Suite
+## Papers in this Research Suite
 
-| Paper / Topic Slug | Paper Title | Status | Replication Package | DOI / Zenodo |
-|---|---|:---:|:---:|:---:|
-| **`paper7-emergency-referral-search-friction`** | *Emergency Referral Search Friction — Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals* | Submission-Ready | [`./papers/paper7-emergency-referral-search-friction`](./papers/paper7-emergency-referral-search-friction) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper8-event-driven-hospital-telemetry`** | *Event-Driven Hospital Telemetry — Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines* | Submission-Ready | [`./papers/paper8-event-driven-hospital-telemetry`](./papers/paper8-event-driven-hospital-telemetry) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper9-pharmacy-batch-fefo-simulation`** | *Pharmacy Batch FEFO Simulation — Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation* | Submission-Ready | [`./papers/paper9-pharmacy-batch-fefo-simulation`](./papers/paper9-pharmacy-batch-fefo-simulation) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper10-telemetry-credit-underwriting`** | *Telemetry Credit Underwriting — Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Private Outpatient Clinics in Frontier Markets* | Submission-Ready | [`./papers/paper10-telemetry-credit-underwriting`](./papers/paper10-telemetry-credit-underwriting) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper11-micro-health-insurance-informal-labor`** | *Micro-Health Insurance Informal Labor — Micro-Health Insurance for Informal Labor: Actuarial Calibration and Dynamic Reserve Sizing for Daily Mobile Premium Collections* | Submission-Ready | [`./papers/paper11-micro-health-insurance-informal-labor`](./papers/paper11-micro-health-insurance-informal-labor) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper14-health-data-sovereignty-ndpa-gdpr`** | *Health Data Sovereignty (NDPA / GDPR / HIPAA) — Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA* | Submission-Ready | [`./papers/paper14-health-data-sovereignty-ndpa-gdpr`](./papers/paper14-health-data-sovereignty-ndpa-gdpr) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper15-controlled-substances-pos-governance`** | *Controlled Substances POS Governance — Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture* | Submission-Ready | [`./papers/paper15-controlled-substances-pos-governance`](./papers/paper15-controlled-substances-pos-governance) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
+|---|---|:---:|:---:|
+| **`paper7-emergency-referral-search-friction`** | *Emergency Referral Search Friction: Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals* | [`./papers/paper7-emergency-referral-search-friction`](./papers/paper7-emergency-referral-search-friction) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper8-event-driven-hospital-telemetry`** | *Event-Driven Hospital Telemetry: Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines* | [`./papers/paper8-event-driven-hospital-telemetry`](./papers/paper8-event-driven-hospital-telemetry) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper9-pharmacy-batch-fefo-simulation`** | *Pharmacy Batch FEFO Simulation: Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation* | [`./papers/paper9-pharmacy-batch-fefo-simulation`](./papers/paper9-pharmacy-batch-fefo-simulation) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper10-telemetry-credit-underwriting`** | *Telemetry Credit Underwriting: Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Private Outpatient Clinics in Frontier Markets* | [`./papers/paper10-telemetry-credit-underwriting`](./papers/paper10-telemetry-credit-underwriting) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper11-micro-health-insurance-informal-labor`** | *Micro-Health Insurance Informal Labor: Micro-Health Insurance for Informal Labor: Actuarial Calibration and Dynamic Reserve Sizing for Daily Mobile Premium Collections* | [`./papers/paper11-micro-health-insurance-informal-labor`](./papers/paper11-micro-health-insurance-informal-labor) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper14-health-data-sovereignty-ndpa-gdpr`** | *Health Data Sovereignty (NDPA / GDPR / HIPAA): Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA* | [`./papers/paper14-health-data-sovereignty-ndpa-gdpr`](./papers/paper14-health-data-sovereignty-ndpa-gdpr) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper15-controlled-substances-pos-governance`** | *Controlled Substances POS Governance: Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture* | [`./papers/paper15-controlled-substances-pos-governance`](./papers/paper15-controlled-substances-pos-governance) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -27,7 +27,7 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-medqrib/
+medqrib-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
@@ -90,8 +90,8 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/igefadele/medqrib.git
-   cd medqrib
+   git clone https://github.com/igefadele/medqrib-research.git
+   cd medqrib-research
    ```
 2. **Navigate to the Target Paper Package:**
    ```bash
@@ -109,7 +109,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
   title={Clinical Telemetry, Health Informatics & Healthcare Operations Suite},
   author={Ige Fadele},
   year={2026},
-  howpublished={\url{https://github.com/igefadele/medqrib}}
+  howpublished={\url{https://github.com/igefadele/medqrib-research}}
 }
 ```
 
