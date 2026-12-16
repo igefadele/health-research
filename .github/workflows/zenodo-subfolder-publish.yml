@@ -86,7 +86,7 @@ jobs:
           import yaml
           import requests
 
-          token = os.environ.get("ZENODO_TOKEN")
+          token = (os.environ.get("ZENODO_TOKEN") or "").strip()
           if not token:
               sys.exit("Error: Neither ZENODO_TOKEN nor ZENODO_SECRET is set.")
 
