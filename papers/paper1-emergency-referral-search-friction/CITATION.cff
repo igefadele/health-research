@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/health-research/tree/main/papers/paper1-emergency-referral-search-friction"
+url: "https://github.com/igefadele/health-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "health"
+  - "emergency-referral-search-friction"
+
+preferred-citation:
+  type: article
+  title: "Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

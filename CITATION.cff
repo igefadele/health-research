@@ -1,97 +1,52 @@
 cff-version: 1.2.0
 message: "If you use assets, simulation routines, or datasets from this repository, please cite the specific paper subfolder or this research suite as below."
-title: "Clinical Telemetry, Health Informatics & Healthcare Operations Suite"
+title: "Digital Health Systems, Clinical AI, and Health Informatics"
 type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "MedQrib Research / Independent"
-repository-code: "https://github.com/igefadele/medqrib-research"
-url: "https://github.com/igefadele/medqrib-research"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/health-research"
+url: "https://github.com/igefadele/health-research"
 license: "MIT"
-date-released: "2026-11-16"
+date-released: "2026-12-18"
 keywords:
-  - "medqrib"
-  - "research monorepo"
-  - "open science"
+  - "digital health"
+  - "clinical ai"
+  - "health informatics"
   - "replication package"
 
 references:
   - type: article
-    title: "Emergency Referral Search Friction — Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals"
+    title: "Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper7-emergency-referral-search-friction"
-    scope: "Cite this reference when utilizing assets in the /papers/paper7-emergency-referral-search-friction directory."
+    url: "https://github.com/igefadele/health-research/tree/main/papers/paper1-emergency-referral-search-friction"
+    scope: "Cite this reference when utilizing assets in the /papers/paper1-emergency-referral-search-friction directory."
 
   - type: article
-    title: "Event-Driven Hospital Telemetry — Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines"
+    title: "Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper8-event-driven-hospital-telemetry"
-    scope: "Cite this reference when utilizing assets in the /papers/paper8-event-driven-hospital-telemetry directory."
+    url: "https://github.com/igefadele/health-research/tree/main/papers/paper2-event-driven-hospital-telemetry"
+    scope: "Cite this reference when utilizing assets in the /papers/paper2-event-driven-hospital-telemetry directory."
 
   - type: article
-    title: "Pharmacy Batch FEFO Simulation — Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
+    title: "Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper9-pharmacy-batch-fefo-simulation"
-    scope: "Cite this reference when utilizing assets in the /papers/paper9-pharmacy-batch-fefo-simulation directory."
-
-  - type: article
-    title: "Telemetry Credit Underwriting — Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Private Outpatient Clinics in Frontier Markets"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
-    year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper10-telemetry-credit-underwriting"
-    scope: "Cite this reference when utilizing assets in the /papers/paper10-telemetry-credit-underwriting directory."
-
-  - type: article
-    title: "Micro-Health Insurance Informal Labor — Micro-Health Insurance for Informal Labor: Actuarial Calibration and Dynamic Reserve Sizing for Daily Mobile Premium Collections"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
-    year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper11-micro-health-insurance-informal-labor"
-    scope: "Cite this reference when utilizing assets in the /papers/paper11-micro-health-insurance-informal-labor directory."
-
-  - type: article
-    title: "Health Data Sovereignty (NDPA / GDPR / HIPAA) — Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
-    year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper14-health-data-sovereignty-ndpa-gdpr"
-    scope: "Cite this reference when utilizing assets in the /papers/paper14-health-data-sovereignty-ndpa-gdpr directory."
-
-  - type: article
-    title: "Controlled Substances POS Governance — Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture"
-    authors:
-      - family-names: "Fadele"
-        given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "MedQrib Research / Independent"
-    year: 2026
-    url: "https://github.com/igefadele/medqrib-research/tree/main/papers/paper15-controlled-substances-pos-governance"
-    scope: "Cite this reference when utilizing assets in the /papers/paper15-controlled-substances-pos-governance directory."
-
+    url: "https://github.com/igefadele/health-research/tree/main/papers/paper3-pharmacy-batch-fefo-simulation"
+    scope: "Cite this reference when utilizing assets in the /papers/paper3-pharmacy-batch-fefo-simulation directory."

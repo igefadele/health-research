@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/health-research/tree/main/papers/paper3-pharmacy-batch-fefo-simulation"
+url: "https://github.com/igefadele/health-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "health"
+  - "pharmacy-batch-fefo-simulation"
+
+preferred-citation:
+  type: article
+  title: "Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

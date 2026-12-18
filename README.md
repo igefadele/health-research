@@ -1,9 +1,10 @@
-# Clinical Telemetry, Health Informatics & Healthcare Operations Suite
+# Digital Health Systems, Clinical AI, and Health Informatics
 
-This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **MEDQRIB** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for published and submitted papers in this research theme.
 
-> **Project Scope:** Health Informatics, Distributed Telemetry & Healthcare Operations  
-> **Lead Researcher:** Ige Amos Fadele (MedQrib Research / Independent)  
+> **Theme Scope:** Digital Health Systems, Clinical AI Safety, and Health-System Informatics.
+
+> **Lead Researcher:** Ige Amos Fadele  
 > **ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 
 ---
@@ -12,13 +13,9 @@ This repository houses the public replication packages, empirical datasets, and 
 
 | Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
 |---|---|:---:|:---:|
-| **`paper7-emergency-referral-search-friction`** | *Emergency Referral Search Friction: Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals* | [`./papers/paper7-emergency-referral-search-friction`](./papers/paper7-emergency-referral-search-friction) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper8-event-driven-hospital-telemetry`** | *Event-Driven Hospital Telemetry: Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines* | [`./papers/paper8-event-driven-hospital-telemetry`](./papers/paper8-event-driven-hospital-telemetry) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper9-pharmacy-batch-fefo-simulation`** | *Pharmacy Batch FEFO Simulation: Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation* | [`./papers/paper9-pharmacy-batch-fefo-simulation`](./papers/paper9-pharmacy-batch-fefo-simulation) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper10-telemetry-credit-underwriting`** | *Telemetry Credit Underwriting: Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Private Outpatient Clinics in Frontier Markets* | [`./papers/paper10-telemetry-credit-underwriting`](./papers/paper10-telemetry-credit-underwriting) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper11-micro-health-insurance-informal-labor`** | *Micro-Health Insurance Informal Labor: Micro-Health Insurance for Informal Labor: Actuarial Calibration and Dynamic Reserve Sizing for Daily Mobile Premium Collections* | [`./papers/paper11-micro-health-insurance-informal-labor`](./papers/paper11-micro-health-insurance-informal-labor) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper14-health-data-sovereignty-ndpa-gdpr`** | *Health Data Sovereignty (NDPA / GDPR / HIPAA): Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA* | [`./papers/paper14-health-data-sovereignty-ndpa-gdpr`](./papers/paper14-health-data-sovereignty-ndpa-gdpr) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper15-controlled-substances-pos-governance`** | *Controlled Substances POS Governance: Point-of-Sale Verification and Controlled Substance Governance in Fragmented Retail Drug Markets: A Regulatory Informatics Architecture* | [`./papers/paper15-controlled-substances-pos-governance`](./papers/paper15-controlled-substances-pos-governance) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper1-emergency-referral-search-friction`** | *Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals* | [`./papers/paper1-emergency-referral-search-friction`](./papers/paper1-emergency-referral-search-friction) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-event-driven-hospital-telemetry`** | *Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines* | [`./papers/paper2-event-driven-hospital-telemetry`](./papers/paper2-event-driven-hospital-telemetry) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-pharmacy-batch-fefo-simulation`** | *Mitigating Expiry Decay and Working Capital Loss in African Community Pharmacies: An Empirical First-Expired-First-Out (FEFO) Simulation* | [`./papers/paper3-pharmacy-batch-fefo-simulation`](./papers/paper3-pharmacy-batch-fefo-simulation) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -27,47 +24,23 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-medqrib-research/
+health-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
-│   ├── paper7-emergency-referral-search-friction/
+│   ├── paper1-emergency-referral-search-friction/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper8-event-driven-hospital-telemetry/
+│   ├── paper2-event-driven-hospital-telemetry/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper9-pharmacy-batch-fefo-simulation/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper10-telemetry-credit-underwriting/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper11-micro-health-insurance-informal-labor/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper14-health-data-sovereignty-ndpa-gdpr/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper15-controlled-substances-pos-governance/
+│   ├── paper3-pharmacy-batch-fefo-simulation/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
@@ -77,41 +50,3 @@ medqrib-research/
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index
 ```
-
----
-
-## Zenodo DOI & Archival Releases
-
-Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions. Reviewers and readers can access the frozen archival snapshots and cite specific versions directly via the Zenodo badges in the table above or the `CITATION.cff` file inside each paper directory.
-
----
-
-## Replication & Usage Instructions
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/igefadele/medqrib-research.git
-   cd medqrib-research
-   ```
-2. **Navigate to the Target Paper Package:**
-   ```bash
-   cd papers/paper7-emergency-referral-search-friction
-   ```
-3. **Execute Numerical Models & Reproduce Plots:**
-   Inspect the paper-specific `README.md` for exact dependencies, then execute the replication scripts directly.
-
----
-
-## Citation
-
-```bibtex
-@misc{fadele2026_medqrib_suite,
-  title={Clinical Telemetry, Health Informatics & Healthcare Operations Suite},
-  author={Fadele, Ige Amos},
-  year={2026},
-  howpublished={\url{https://github.com/igefadele/medqrib-research}}
-}
-```
-
----
-*Maintained under Open Science principles for rigorous academic verification and algorithmic reproducibility.*

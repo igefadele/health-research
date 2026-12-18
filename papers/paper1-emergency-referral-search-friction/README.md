@@ -1,4 +1,4 @@
-# Emergency Referral Search Friction
+# Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals
 
 ## Information Asymmetry and Emergency Search Friction in Urban Healthcare: A Spatial Routing Model for Acute Referrals
 

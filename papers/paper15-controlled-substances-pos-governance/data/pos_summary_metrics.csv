@@ -1,4 +1,0 @@
-Configuration,Total Runs,Transaction Success Rate (%),Diversion Interception Rate (%),False-Positive Block Rate (%),Mean Latency Overhead (s),P95 Latency (s),P99 Latency (s)
-Config A (Legitimate),250,100.0%,N/A,0.0%,+1.35s,1.47s,1.50s
-Config B (Forged/Refill Abuse),150,0.0%,100.0%,0.0%,+0.43s,0.50s,0.52s
-Config C (Unauthorized Staff),100,0.0%,100.0%,0.0%,+0.28s,0.33s,0.34s

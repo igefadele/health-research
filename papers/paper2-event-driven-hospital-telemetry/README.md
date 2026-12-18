@@ -1,4 +1,4 @@
-# Event-Driven Hospital Telemetry
+# Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines
 
 ## Event-Driven Hospital Capacity Telemetry: Eliminating Manual State Updates in Clinical Availability Engines
 
